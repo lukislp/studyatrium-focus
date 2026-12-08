@@ -2,9 +2,9 @@
 
 (formerly StudyLife)
 
-[![CI](https://github.com/lukislp/studylife-focus/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studylife-focus/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lukislp/studylife-focus/badge)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studylife-focus) [![CodeQL](https://github.com/lukislp/studylife-focus/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studylife-focus/security/code-scanning)
-[![Release](https://img.shields.io/github/v/release/lukislp/studylife-focus)](https://github.com/lukislp/studylife-focus/releases)
-[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studylife-focus)](LICENSE)
+[![CI](https://github.com/lukislp/studyatrium-focus/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studyatrium-focus/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lukislp/studyatrium-focus/badge)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studyatrium-focus) [![CodeQL](https://github.com/lukislp/studyatrium-focus/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studyatrium-focus/security/code-scanning)
+[![Release](https://img.shields.io/github/v/release/lukislp/studyatrium-focus)](https://github.com/lukislp/studyatrium-focus/releases)
+[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studyatrium-focus)](LICENSE)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)](https://www.typescriptlang.org/)
 
@@ -36,7 +36,7 @@ browsers use the same packaging, only their extensions page lives at a different
 ### From a release
 
 1. Download `studylife-focus-v<version>.zip` from the
-   [latest release](https://github.com/lukislp/studylife-focus/releases/latest).
+   [latest release](https://github.com/lukislp/studyatrium-focus/releases/latest).
 2. Unzip it into a folder you intend to keep. `manifest.json` sits at the top level of the
    archive, so the unzipped folder *is* the extension folder - don't wrap it in another one.
 3. Open `chrome://extensions` and turn **Developer mode** on (top right).
@@ -56,7 +56,7 @@ check the download is the artifact that pipeline built, before unpacking it:
 
 ```bash
 cosign verify-blob --bundle studylife-focus-v<version>.zip.sigstore.json \
-  --certificate-identity-regexp '^https://github.com/lukislp/studylife-focus/\.github/workflows/ci\.yml@refs/heads/main$' \
+  --certificate-identity-regexp '^https://github.com/lukislp/(studylife|studyatrium)-focus/\.github/workflows/ci\.yml@refs/heads/main$' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   studylife-focus-v<version>.zip
 ```
