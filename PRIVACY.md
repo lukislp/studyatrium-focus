@@ -1,6 +1,6 @@
 # Privacy Policy - StudyAtrium Focus
 
-StudyAtrium Focus is a browser extension for a self-hosted [StudyAtrium](https://github.com/lukislp/studylife)
+StudyAtrium Focus is a browser extension for a self-hosted [StudyAtrium](https://github.com/lukislp/studyatrium)
 instance, bundling two independent features (Guard and Tune). There is no vendor server involved -
 your data goes at most three places: your own StudyAtrium server, Spotify's own API (Tune only,
 using credentials you obtain directly from Spotify), and your own device's local browser storage.

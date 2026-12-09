@@ -9,7 +9,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6)](https://www.typescriptlang.org/)
 
 A browser extension with two independent, separately-toggleable features tied to your
-[StudyAtrium](https://github.com/lukislp/studylife) focus-timer session:
+[StudyAtrium](https://github.com/lukislp/studyatrium) focus-timer session:
 
 - **Guard** - blocks or allows sites while a session is running, so opening a distracting site
   during deep-work time takes a deliberate detour instead of one click.
@@ -89,7 +89,7 @@ set the server URL again and reconnect Guard and Tune once. Recommended: load th
 ## How it works
 
 1. **General tab**: point the extension at your self-hosted StudyAtrium server (base URL only, e.g.
-   `https://studylife.example.com` - no path needed, every subpage/API route under it is covered)
+   `https://studyatrium.example.com` - no path needed, every subpage/API route under it is covered)
    and save it. This is shared by both features - connect either or both from their own tabs next.
 2. **Guard tab**: connect (the same passkey-backed consent flow studylife-capture and
    studylife-mcp use - no API key to copy/paste), then choose a mode:
