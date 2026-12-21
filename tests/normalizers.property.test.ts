@@ -3,7 +3,7 @@
 // the rules engine and a bare origin for API URL concatenation. Both must be total functions
 // (never throw) and idempotent, and normalizeDomain must never keep a scheme, port or path.
 import { describe, expect, it } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { normalizeDomain } from "../src/rules";
 import { normalizeServerUrl } from "../src/settings";
 
